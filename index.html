@@ -5,10 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+        <link rel="shortcut icon" href="./Assets/logo-header.png" type="image/x-icon">
     <title>Mario's Project</title>
 </head>
 
 <body>
+    <header>
+
+        <img src="./Assets/logo-header.png" alt="Logo do Mario"></li>
+        <a href="#">Início</a></li>
+        <a href="#">Serviços</a></li>
+        <a href="#">Sobre Nós</a></li>
+        <a href="#">Contato</a></li>
+
+    </header>
     <div class="Background">
         <div class="Left-Side">
             <img src="./Assets/logo.png" alt="Logo do Super Mario Bros" class="Logo">
@@ -21,6 +35,11 @@
                 vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi!</p>
 
             <button class="Contact">Entre em Contato</button>
+
+            <a href="https://wa.me/5527998742448?text=Sauda%C3%A7%C3%B5es!%20Voc%C3%AA%20entrou%20em%20contato%20a%20prestadora%20de%20servi%C3%A7os%20Mario%20Bros.%20%0AComo%20podemos%20ajuda-lo%3F"
+                class="Whatsapp">
+                <img src="./Assets/whatsapp.png" alt="Ícone do WhatsApp">
+            </a>
         </div>
         <div class="Right-Side">
 
@@ -28,10 +47,20 @@
 
         </div>
     </div>
+
     <div class="Background-Video">
         <video src="./Assets/video.mp4" autoplay muted loop></video>
         <div class="Mask"></div>
     </div>
+
+    <form class="Contact-Form">
+        <input type="text" placeholder="Digite seu nome">
+        <input type="tel" placeholder="Digite seu telefone">
+        <textarea placeholder="Descreva seu problema"></textarea>
+        <button type="submit" class="Form-Button">Solicitar Orçamento</button>
+    </form>
+
+    <div class="Form-Mask"></div>
 </body>
 
 </html>
