@@ -131,7 +131,8 @@ video {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    z-index: 1;    
+    z-index: 1;
+    transition: left 1s ease-in-out;    
 }
 
 input, textarea {
@@ -146,10 +147,12 @@ textarea {
 }
 
 .Form-Mask {
+    visibility: hidden;
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
     background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    transition: visibility 1s ease-in-out;
 }

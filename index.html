@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-        <link rel="shortcut icon" href="./Assets/logo-header.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./Assets/logo-header.png" type="image/x-icon">
     <title>Mario's Project</title>
 </head>
 
@@ -34,7 +34,7 @@
                 Apresentamos a
                 vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi!</p>
 
-            <button class="Contact">Entre em Contato</button>
+            <button onclick="openContactForm()" class="Contact">Entre em Contato</button>
 
             <a href="https://wa.me/5527998742448?text=Sauda%C3%A7%C3%B5es!%20Voc%C3%AA%20entrou%20em%20contato%20a%20prestadora%20de%20servi%C3%A7os%20Mario%20Bros.%20%0AComo%20podemos%20ajuda-lo%3F"
                 class="Whatsapp">
@@ -53,14 +53,15 @@
         <div class="Mask"></div>
     </div>
 
-    <form class="Contact-Form">
-        <input type="text" placeholder="Digite seu nome">
-        <input type="tel" placeholder="Digite seu telefone">
-        <textarea placeholder="Descreva seu problema"></textarea>
+    <form class="Contact-Form" action="https://formcarry.com/s/QENeIWSgQCE" method="POST" enctype="multipart/form-data">
+        <input type="text" placeholder="Digite seu nome" name="name">
+        <input type="tel" placeholder="Digite seu telefone" name="phone">
+        <textarea placeholder="Descreva seu problema" name="message"></textarea>
         <button type="submit" class="Form-Button">Solicitar Orçamento</button>
     </form>
 
-    <div class="Form-Mask"></div>
+    <div onclick="closeContactForm()" class="Form-Mask"></div>
 </body>
+<script src="./scripts.js"></script>
 
 </html>
