@@ -6,6 +6,7 @@
 }
 
 header {
+    width: 100%;
     display: flex;
     align-items: center;
     gap: 20px;
@@ -51,7 +52,8 @@ p {
     color: #ffffff;
 }
 
-.Contact, .Form-Button {
+.Contact,
+.Form-Button {
     height: 50px;
     background-color: #ff0000;
     color: white;
@@ -132,10 +134,11 @@ video {
     flex-direction: column;
     gap: 10px;
     z-index: 1;
-    transition: left 1s ease-in-out;    
+    transition: left 1s ease-in-out;
 }
 
-input, textarea {
+input,
+textarea {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
@@ -155,4 +158,37 @@ textarea {
     height: 100%;
     background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
     transition: visibility 1s ease-in-out;
+}
+
+@media (max-width: 909px) {
+
+    .Background {
+        flex-direction: column;
+        padding: 50px;
+    }
+
+    .Left-Side,
+    .Right-Side {
+        width: 100%;
+    }
+
+    .Mario-Bros {
+        height: 300px;
+    }
+
+    .Right-Side img {
+        width: 75%;
+        height: auto;
+        align-items: center;
+    }
+
+    header {
+        justify-content: space-evenly;
+        gap: 10px;
+        margin: 5px 10px;
+    }
+
+    header img{
+        display: none;
+    }
 }
